@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PyShop</title>
+</head>
+<body>
+    <h1>Products</h1>
+    {% for product in products %}
+        <div>
+            <h3>{{ product.name }}</h3>
+            <p>{{ product.description }}</p>
+            <strong>${{ product.price }}</strong>
+            {% if product.image %}
+                <img src="{{ product.image.url }}" width="150" />
+            {% endif %}
+        </div>
+    {% endfor %}
+</body>
+</html>
